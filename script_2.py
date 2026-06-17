@@ -105,7 +105,7 @@ print(f"   filas resultado final : {len(df):,}")
 print("=" * 65)
 
 # ==============================================================================
-# RESUMEN DETALLADO DE CADA PASO
+# resumen detallado de cada paso
 # ==============================================================================
 
 # para la explicación usamos una muestra del resultado final (más legible)
@@ -159,7 +159,7 @@ print(f"\ncolumna 'Cabin' eliminada (77% de nulos — no recuperable)")
 print("=" * 65)
 
 # ==============================================================================
-# CONCLUSIÓN Y RESULTADO FINAL
+# conclusión y resultado final
 # ==============================================================================
 
 print("\n" + "#" * 65)
